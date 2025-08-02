@@ -1,0 +1,43 @@
+.cointainer{
+    /* border:2px dotted rgb(0, 174, 255); */
+    /* height:400px; */
+    margin:100px;
+    padding:40px;
+    padding-right:30px;
+    
+}
+.child1{
+    display:inline-block;
+    /* border:2px dotted red; */
+    /* height:300px; */
+    width:200px;
+    margin-right:50px;
+    margin-left:20px;
+    }
+.child2{
+    display:inline-block;
+    /* border:2px dotted red; */
+    /* height:300px; */
+    width:200px;
+    margin-right:50px;
+    }
+.child3{
+    display:inline-block;
+    /* border:2px dotted red; */
+    /* height:300px; */
+    width:200px;
+    margin-right:50px;
+    }
+.child4{
+    display:inline-block;
+    /* border:2px dotted red; */
+    /* height:300px; */
+    width:200px;
+    margin-right:50px;
+    }
+    img{
+    width:100%;
+    height:350px;
+    object-fit: cover;
+   border-radius:8px;
+    }
